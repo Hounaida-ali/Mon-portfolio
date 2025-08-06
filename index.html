@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <a href="#hero" class="logo" style="--i:1">portfolio</a>
+        <nav class="navbar">
+            <a href="#A-propos" style="--i:2" class="active">A propos</a>
+            <a href="#service" style="--i:3">Services</a>
+            <a href="#projet" style="--i:4">Projets</a>
+            <a href="#compétence" style="--i:5">Compétences</a>
+            <a href="#contact" style="--i:6">Contact</a>
+        </nav>
+    </header>
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h3>Bonjour, c'est moi</h3>
+            <h1>Hounaida Ali Bilal</h1>
+            <h3>je suis une <span class="text"></span></h3>
+            <h3>Bienvenue sur mon portfolio !</h3>
+            <p>Développeuse web passionné, prête à transformer
+                <br>vos idées en réalité numérique
+            </p>
+            <div class="hero-action">
+                <a href="https://www.facebook.com/photo?fbid=122097860288446202&set=a.122097860330446202&locale=fr_FR" style="--i:7"><box-icon type='logo' name='facebook' color="white"></box-icon></a>
+                <a href="https://www.linkedin.com/feed/?trk=guest_homepage-basic_google-one-tap-submit" style="--i:8"><box-icon type='logo' name='linkedin-square' color="white"></box-icon></a>
+                <a href="https://github.com/" style="--i:9"><box-icon type='logo' name='github' color="white"></box-icon></a>
+                <a href="#" style="--i:10"><box-icon type='logo' name='whatsapp' color="white"></box-icon></a>
+            </div>
+            <a href="#" class="btn-box">En savoir plus</a>
+        </div>
+        <div class="hero-img">
+            <img src="images/hd.jpg" alt="hero image">
+        </div>
+    </section>
+    <section class="A-propos" id="A-propos">
+        <div class="hero-img" id="image">
+            <img src="images/hd.jpg" alt="">
+        </div>
+        <div class="A-propos-text">
+            <h2>A propos de <span>moi</span></h2>
+            <h4>Devellopeuse front-end !</h4>
+            <p>Je suis développeuse front-end,animée par une passion profonde pour la création d’interfaces web
+                modernes,intuitives et élégantes.<br> Mon parcours m’a permis d’acquérir une solide expertise dans le
+                développement d’applications web,en mettant l’accent sur l’expérience utilisateur et la
+                performance.
+                Je conçois des interfaces web modernes en combinant rigueur technique et sens du design,grâce
+                à la maîtrise de technologies telles que HTML,CSS et JavaScript. Je m’efforce de créer des
+                expériences utilisateur fluides et engageantes,tout en respectant les normes de performance  et
+                d’accessibilité.Mon objectif est de transformer des idées en solutions numériques innovantes qui
+                répondent aux besoins des utilisateurs. <br>
+                Toujours curieuse et créative, je reste en veille constante sur les tendances du web design et les
+                nouvelles technologies,afin de proposer des solutions innovantes,à la hauteur des attentes de
+                <br>chaque projet.
+            </p>
+            <a href="#" class="btn-box" id="bouton">A propos de moi</a>
+        </div>
+    </section>
+
+    <section class="my-services">
+        <div class="service" id="service">
+            <div class="container">
+                <h1 class="title">Mes <span>services</span></h1>
+                <div class="service-list">
+                    <div>
+                        <box-icon name='code-alt' color='#00fff7'></box-icon>
+                        <h2>UI/UX Design</h2>
+                        <p>Mon approche du développement <br>front-end inclus une attention <br> particulière
+                            aux détails graphique.<br>capable de comprendre et <br>d'interpréter les principes
+                            UI/UX.</p>
+                        <a href="#" class="red">Apprendre plus</a>
+                    </div>
+                    <div>
+                        <box-icon name='crop' color='#00fff7'></box-icon>
+                        <h2>UI/UX Design</h2>
+                        <p>Developpement d'interfaces web <br>en mobile-first design, garantissant<br> une
+                            experience utilisqteur optimale<br> sur tous les support,un rendu <br>adaptable est donc
+                            <br>nécessaire
+                        </p>
+                        <a href="#" class="red">Apprendre plus</a>
+                    </div>
+                    <div>
+                        <box-icon name='apple' type='logo' color='#00fff7'></box-icon>
+                        <h2>UI/UX Design</h2>
+                        <p>avant toute integration ,j'utilise Figma <br> pour interpréter une interface
+                            claire,<br>structuré et validée,permettant ainsi de <br>transformer chaque maquette
+                            en code<br> precis.</p>
+                        <a href="#" class="red">Apprendre plus</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="project">
+        <div class="A-propos-text" id="projet">
+            <h2 class="title">Mes <span>Projets</span></h2>
+            <p id="phrase">Plusieurs projets ont été conçus et développés afin de répondre à des problématiques 
+                techniques variées, alliant algorithmie, modélisation de données et automatisation de processus.
+                Une application de génération aléatoire de groupes a été développée,intégrant un moteur de
+                répartition dynamique capable de former des groupes équilibrés à partir de paramètres définis par l’utilisateur,
+                avec une interface ergonomique favorisant une interaction fluide. Un second projet a porté sur la conception d’un générateur de messagerie
+                automatique,permettant de produire des messages personnalisés à partir de modèles prédéfinis, dans une logique
+                de gain de temps et de standardisation des communications.<br> Par ailleurs, la base de données d’un système de
+                gestion de restaurant a été entièrement modélisée, incluant la définition des entités (clients, commandes, produits,
+                paiements),la structuration relationnelle et la création de requêtes SQL assurant la cohérence, l’intégrité et
+                la performance des opérations. Ces projets m’ont permis de developper mes compétences en logique algorithmique, en
+                structuration de données, et en développement d’interfaces adaptées aux besoins utilisateurs.</p>
+        </div>
+        <div class="container">
+            <div class="service-list">
+                <div class="card">
+                    <img src="images/Image collée (3).png" alt="Sahel 3D Explorer" />
+                    <h2>Resaurant-Ombre-Afrique</h2>
+                    <p>Une base de données pour un restaurant est créée afin d’organiser et gérer efficacement les
+                        informations relatives aux réservations, au menu, aux commandes, au personnel, aux stocks et aux
+                        clients, afin d’optimiser le fonctionnement et la rentabilité de l’établissement.</p>
+                    <div class="buttons">
+                          <a href="https://github.com/Hounaida-ali/Restaurant_Ombre_Afrique.git" class="btn-outline">code source </a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/Image collée (4).png" alt="Sahel 3D Explorer" />
+                    <h2>Générateur-Groupes-Aléatoire</h2>
+                    <p>La constitution rapide,équilibrée et équitable de groupes vise à faciliter l’organisation
+                        d’activités collaboratives dans des contextes éducatifs, professionnels ou sociaux, et se trouve
+                        assurée par une application dédiée.</p>
+                    <div class="buttons">
+                         <a href="https://github.com/Hounaida-ali/generateur-groupe-main" class="btn-outline">code source</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/Image collée (6).png" alt="Sahel 3D Explorer" />
+                    <h2>Application-Messagerie</h2>
+                    <p>Une application de messagerie est conçue pour permettre aux utilisateurs d’échanger facilement
+                        des messages dans un environnement fiable et adapté à leurs besoins.</p>
+                    <div class="buttons">
+                        <button class="btn-outline">code source</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="compétence" id="compétence">
+        <h1 class="title">Mes <span>Compétences</span></h1>
+        <div class="compétences">
+            <div class="container1" id="projets">
+                <h1 class="heading1" id="head">Compétences techniques</h1>
+                <div class="Compétences-bars">
+                    <div class="bar">
+                        <box-icon name='file-html' type='solid' color='#677bd4'></box-icon>
+                        <div class="info"><span>HTML</span></div>
+                        <div class="progression-line html"><span data-percent="90%"></span></div>
+                    </div>
+                    <div class="bar">
+                        <box-icon name='file-css' type='solid' color='#d69f26'></box-icon>
+                        <div class="info"><span>CSS</span></div>
+                        <div class="progression-line css"><span data-percent="60%"></span></div>
+                    </div>
+                    <div class="bar">
+                        <box-icon name='javascript' type='logo' color='#d167d4'></box-icon>
+                        <div class="info"><span>JavaScript</span></div>
+                        <div class="progression-line javascript"><span data-percent="40%"></span></div>
+                    </div>
+                    <div class="bar">
+                        <box-icon name='angular' type='logo' color='#e0868c'></box-icon>
+                        <div class="info"><span>Angular</span></div>
+                        <div class="progression-line angulaire"><span data-percent="30%"></span></div>
+                    </div>
+                    <div class="bar">
+                        <box-icon name='figma' type='logo' color='#11bdbb'></box-icon>
+                        <div class="info"><span>Figma</span></div>
+                        <div class="progression-line figma"><span data-percent="80%"></span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <h1 class="heading1">Compétences professionnelles</h1>
+                <div class="radial-bars">
+                    <div class="radial-bar">
+                        <svg viewBox="0 0 200 200">
+                            <circle class="progression-bar" cx="100" cy="100" r="80"></circle>
+                            <circle class="figures figure-1" cx="100" cy="100" r="80"></circle>
+                        </svg>
+                        <div class="pourcentage">90%</div>
+                        <div class="text1">Créativité</div>
+                    </div>
+                    <div class="radial-bar">
+                        <svg viewBox="0 0 200 200">
+                            <circle class="progression-bar" cx="100" cy="100" r="80"></circle>
+                            <circle class="figures figure-2" cx="100" cy="100" r="80"></circle>
+                        </svg>
+                        <div class="pourcentage">50%</div>
+                        <div class="text1">Communication</div>
+                    </div>
+                    <div class="radial-bar">
+                        <div class="text1">Résolution de problèmes</div>
+                        <svg viewBox="0 0 200 200">
+                            <circle class="progression-bar" cx="100" cy="100" r="80"></circle>
+                            <circle class="figures figure-3" cx="100" cy="100" r="80"></circle>
+                        </svg>
+                        <div class="pourcentage">50%</div>
+                    </div>
+                    <div class="radial-bar">
+                        <div class="text1">Travail d'équipe</div>
+                        <svg viewBox="0 0 200 200">
+                            <circle class="progression-bar" cx="100" cy="100" r="80"></circle>
+                            <circle class="figures figure-4" cx="100" cy="100" r="80"></circle>
+                        </svg>
+                        <div class="pourcentage">70%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <div class="contact-text">
+            <h2 class="title">Mon <span>contact</span></h2>
+            <h4>Contacte-Moi</h4>
+            <p>Je demeure pleinement disposé à envisager de nouvelles opportunités de collaboration, qu’il s’agisse d’un
+                projet, d’un engagement professionnel ou d’un échange d’idées enrichissant. Si vous avez un projet à
+                concrétiser ou si vous souhaitez en apprendre davantage sur mon travail, je vous invite cordialement à
+                me contacter. Ce serait un plaisir d’échanger avec vous et d’explorer les possibilités d’une
+                collaboration fructueuse.N’hésitez pas à utiliser le formulaire de contact ou à m’envoyer un message
+                directement.</p>
+
+            <ul class="contact-list">
+                <li><box-icon name='send' type='solid' color='#00fff7'></box-icon> hounaidaalibilal057@gmail.com</li>
+                <li><box-icon name='phone' type='solid' color='#00fff7'></box-icon> 62468344</li>
+            </ul>
+            <div class="hero-action">
+                <a href="https://www.facebook.com/photo?fbid=122097860288446202&set=a.122097860330446202&locale=fr_FR" style="--i:7"><box-icon type='logo' name='facebook' color="white "></box-icon></a>
+                <a href="https://www.linkedin.com/feed/?trk=guest_homepage-basic_google-one-tap-submit" style="--i:8"><box-icon type='logo' name='linkedin-square' color="white"></box-icon></a>
+                <a href="https://github.com/" style="--i:9"><box-icon type='logo' name='github' color="white"></box-icon></a>
+                <a href="#" style="--i:10"><box-icon type='logo' name='whatsapp' color="white"></box-icon></a>
+            </div>
+        </div>
+        <div class="contact-form">
+            <form action="">
+                <input type="" placeholder="Enter Your Name" required>
+                <input type="email" placeholder="Enter Your Email" required>
+                <input type="" placeholder="Enter Your Subject" required>
+                <textarea name="" id="" cols="40" rows="10" placeholder="Enter Your Message" required></textarea>
+                <input type="submit" value="submit" class="send">
+            </form>
+        </div>
+    </section>
+    <div class="last-text">
+
+
+        <p>Chaque ligne de code est développée avec soin et passion &copy 2025</p>
+    </div>
+    <a href="" class="lien"><box-icon name='up-arrow-alt' color='#000'></box-icon></a>
+    <script src="script.js"></script>
+</body>
+
+</html>
